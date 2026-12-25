@@ -1,0 +1,272 @@
+{
+  "fitted_on": "2026-12-10",
+  "calibration": {
+    "yc_10y3m": {
+      "calm": -1.2142857142857142,
+      "alarm": 0.5480952380952381,
+      "group": "Yield curve"
+    },
+    "yc_10y2y": {
+      "calm": -0.5514285714285714,
+      "alarm": 0.39428571428571424,
+      "group": "Yield curve"
+    },
+    "sahm": {
+      "calm": 0.0,
+      "alarm": 0.8,
+      "group": "Sahm Rule"
+    },
+    "claims": {
+      "calm": 3.6356908993327552,
+      "alarm": 39.99999999999999,
+      "group": "Jobless claims"
+    },
+    "lei": {
+      "calm": -0.25430000000000064,
+      "alarm": 1.5555999999999983,
+      "group": "Leading index"
+    },
+    "philly": {
+      "calm": -14.433333333333334,
+      "alarm": 16.366666666666664,
+      "group": "Manufacturing"
+    },
+    "ipman": {
+      "calm": -1.4872610530157315,
+      "alarm": 2.6853807170550805,
+      "group": "Manufacturing"
+    },
+    "retail": {
+      "calm": -2.5318320813345396,
+      "alarm": 1.9198031269275218,
+      "group": "Consumer"
+    },
+    "income": {
+      "calm": -3.275171157590595,
+      "alarm": -1.0533234317516627,
+      "group": "Consumer"
+    },
+    "sentiment": {
+      "calm": -2.0,
+      "alarm": 13.866666666666674,
+      "group": "Consumer"
+    },
+    "ccdelinq": {
+      "calm": -0.13999999999999968,
+      "alarm": 0.5599999999999996,
+      "group": "Consumer"
+    },
+    "permits": {
+      "calm": -6.7018976699495525,
+      "alarm": 29.356201839423314,
+      "group": "Housing"
+    },
+    "starts": {
+      "calm": -6.378670266621689,
+      "alarm": 28.590767564640597,
+      "group": "Housing"
+    },
+    "baa": {
+      "calm": 0.16952380952380963,
+      "alarm": 1.1100000000000012,
+      "group": "Credit spreads"
+    }
+  },
+  "member_weights": {
+    "yc_10y3m": 0.5084187187397242,
+    "yc_10y2y": 0.49158128126027584,
+    "sahm": 1.0,
+    "claims": 1.0,
+    "lei": 1.0,
+    "philly": 0.5786855016049508,
+    "ipman": 0.4213144983950492,
+    "retail": 0.33658955303321625,
+    "income": 0.09767419639605754,
+    "sentiment": 0.30089306889524303,
+    "ccdelinq": 0.26484318167548315,
+    "permits": 0.5002081390702011,
+    "starts": 0.4997918609297989,
+    "baa": 1.0
+  },
+  "group_weights": {
+    "Housing": 0.1363073531585439,
+    "Credit spreads": 0.09950754725082905,
+    "Jobless claims": 0.1415721867797436,
+    "Yield curve": 0.1614317824819856,
+    "Manufacturing": 0.13371645411035804,
+    "Consumer": 0.12230871062490069,
+    "Sahm Rule": 0.07221428216820025,
+    "Leading index": 0.1329416834254389
+  },
+  "group_auc": {
+    "Housing": 0.8182362859354619,
+    "Credit spreads": 0.7323199117718794,
+    "Jobless claims": 0.8305280740074521,
+    "Yield curve": 0.8768942004856788,
+    "Manufacturing": 0.8121873232696741,
+    "Consumer": 0.7855537056871083,
+    "Sahm Rule": 0.6685984241948654,
+    "Leading index": 0.8103784689451862
+  },
+  "indicator_stats": {
+    "yc_10y3m": {
+      "auc": 0.8798103943754573,
+      "auc_pre12": 0.8965730966090851,
+      "auc_in_rec": 0.8608784012645365,
+      "first_month": "1967-06-30",
+      "recessions_covered": 8,
+      "warned_within_12m": 8,
+      "median_lead_months": 12.0,
+      "false_alarm_pct_normal_months": 26.48752399232246,
+      "median_sub_in_recession": 100.0
+    },
+    "yc_10y2y": {
+      "auc": 0.8672321128653007,
+      "auc_pre12": 0.9113142891800097,
+      "auc_in_rec": 0.812509411233248,
+      "first_month": "1976-12-31",
+      "recessions_covered": 6,
+      "warned_within_12m": 6,
+      "median_lead_months": 12.0,
+      "false_alarm_pct_normal_months": 19.385796545105567,
+      "median_sub_in_recession": 76.25881168177241
+    },
+    "sahm": {
+      "auc": 0.6814561881634341,
+      "auc_pre12": 0.5524132277671145,
+      "auc_in_rec": 0.8271988257875127,
+      "first_month": "1967-06-30",
+      "recessions_covered": 8,
+      "warned_within_12m": 2,
+      "median_lead_months": 7.5,
+      "false_alarm_pct_normal_months": 20.34548944337812,
+      "median_sub_in_recession": 100.0
+    },
+    "claims": {
+      "auc": 0.8306030236840978,
+      "auc_pre12": 0.713218669250646,
+      "auc_in_rec": 0.9631782945736435,
+      "first_month": "1967-11-30",
+      "recessions_covered": 8,
+      "warned_within_12m": 4,
+      "median_lead_months": 10.0,
+      "false_alarm_pct_normal_months": 5.182341650671785,
+      "median_sub_in_recession": 100.0
+    },
+    "lei": {
+      "auc": 0.8141907296847329,
+      "auc_pre12": 0.712432021753039,
+      "auc_in_rec": 0.9291182115840578,
+      "first_month": "1967-06-30",
+      "recessions_covered": 8,
+      "warned_within_12m": 7,
+      "median_lead_months": 8.0,
+      "false_alarm_pct_normal_months": 12.476007677543185,
+      "median_sub_in_recession": 100.0
+    },
+    "philly": {
+      "auc": 0.8112955148562231,
+      "auc_pre12": 0.6970451935695539,
+      "auc_in_rec": 0.9403311718388143,
+      "first_month": "1968-07-31",
+      "recessions_covered": 8,
+      "warned_within_12m": 4,
+      "median_lead_months": 10.0,
+      "false_alarm_pct_normal_months": 13.43570057581574,
+      "median_sub_in_recession": 100.0
+    },
+    "ipman": {
+      "auc": 0.7266400546247177,
+      "auc_pre12": 0.5882236712112231,
+      "auc_in_rec": 0.8837613547157116,
+      "first_month": "1972-08-31",
+      "recessions_covered": 7,
+      "warned_within_12m": 5,
+      "median_lead_months": 12.0,
+      "false_alarm_pct_normal_months": 8.829174664107486,
+      "median_sub_in_recession": 99.8705746098747
+    },
+    "retail": {
+      "auc": 0.7891101371951219,
+      "auc_pre12": 0.688770325203252,
+      "auc_in_rec": 0.9181184668989547,
+      "first_month": "1993-04-30",
+      "recessions_covered": 3,
+      "warned_within_12m": 3,
+      "median_lead_months": 9.0,
+      "false_alarm_pct_normal_months": 8.253358925143955,
+      "median_sub_in_recession": 97.97786524629353
+    },
+    "income": {
+      "auc": 0.5838962471235724,
+      "auc_pre12": 0.42518394113883556,
+      "auc_in_rec": 0.7631477927063339,
+      "first_month": "1967-06-30",
+      "recessions_covered": 8,
+      "warned_within_12m": 4,
+      "median_lead_months": 5.0,
+      "false_alarm_pct_normal_months": 29.366602687140116,
+      "median_sub_in_recession": 100.0
+    },
+    "sentiment": {
+      "auc": 0.7584490090242946,
+      "auc_pre12": 0.645353486884197,
+      "auc_in_rec": 0.8861804222648753,
+      "first_month": "1967-06-30",
+      "recessions_covered": 8,
+      "warned_within_12m": 5,
+      "median_lead_months": 3.0,
+      "false_alarm_pct_normal_months": 15.355086372360843,
+      "median_sub_in_recession": 100.0
+    },
+    "ccdelinq": {
+      "auc": 0.7274843289085545,
+      "auc_pre12": 0.6216814159292036,
+      "auc_in_rec": 0.8635166455962916,
+      "first_month": "1992-05-31",
+      "recessions_covered": 3,
+      "warned_within_12m": 1,
+      "median_lead_months": 12.0,
+      "false_alarm_pct_normal_months": 17.65834932821497,
+      "median_sub_in_recession": 93.57142857142858
+    },
+    "permits": {
+      "auc": 0.8185597183486919,
+      "auc_pre12": 0.7571177223288548,
+      "auc_in_rec": 0.8879530315005081,
+      "first_month": "1967-06-30",
+      "recessions_covered": 8,
+      "warned_within_12m": 6,
+      "median_lead_months": 6.5,
+      "false_alarm_pct_normal_months": 8.061420345489443,
+      "median_sub_in_recession": 100.0
+    },
+    "starts": {
+      "auc": 0.8182946098132575,
+      "auc_pre12": 0.7600167946257198,
+      "auc_in_rec": 0.8841142599074179,
+      "first_month": "1967-06-30",
+      "recessions_covered": 8,
+      "warned_within_12m": 6,
+      "median_lead_months": 8.5,
+      "false_alarm_pct_normal_months": 8.445297504798464,
+      "median_sub_in_recession": 100.0
+    },
+    "baa": {
+      "auc": 0.7361427768528436,
+      "auc_pre12": 0.6023472488803583,
+      "auc_in_rec": 0.8872530202100034,
+      "first_month": "1967-06-30",
+      "recessions_covered": 8,
+      "warned_within_12m": 5,
+      "median_lead_months": 8.0,
+      "false_alarm_pct_normal_months": 10.748560460652591,
+      "median_sub_in_recession": 99.99999999999999
+    }
+  },
+  "composite_calibration": {
+    "raw_normal_median": 13.609579586915505,
+    "raw_recession_median": 79.59309637402674
+  },
+  "composite_auc": 0.9135375022534226
+}

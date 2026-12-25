@@ -1,0 +1,30 @@
+[
+  {
+    "from": "1975-04",
+    "to": "1975-08",
+    "months": 5,
+    "peak": 100.0,
+    "type": "post-recession lag (score still elevated after NBER trough)"
+  },
+  {
+    "from": "1991-04",
+    "to": "1991-06",
+    "months": 3,
+    "peak": 78.1,
+    "type": "post-recession lag (score still elevated after NBER trough)"
+  },
+  {
+    "from": "2020-05",
+    "to": "2020-09",
+    "months": 5,
+    "peak": 96.4,
+    "type": "post-recession lag (score still elevated after NBER trough)"
+  },
+  {
+    "from": "2022-08",
+    "to": "2023-07",
+    "months": 12,
+    "peak": 62.8,
+    "type": "false alarm (no recession followed within 12 months)"
+  }
+]
