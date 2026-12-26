@@ -13,7 +13,7 @@ L = []
 A = L.append
 A("# Recession-risk score - methodology")
 A("")
-A("Fitted %s. Score runs 1-100, where **100 = conditions look like the U.S. is in a recession** and roughly 10 is a typical calm expansion month. Run weekly with `python3 /workspace/recession-watch/run.py`." % m["fitted_on"])
+A("Fitted %s. Score runs 1-100, where **100 = conditions look like the U.S. is in a recession** and roughly 10 is a typical calm expansion month. Run weekly with `python3 run.py`." % m["fitted_on"])
 A("")
 A("## Data (all free, no API key)")
 A("FRED CSV downloads (`https://fred.stlouisfed.org/graph/fredgraph.csv?id=ID`) plus the OECD SDMX API for the OECD Composite Leading Indicator. Each series ID was verified by download on the fit date.")

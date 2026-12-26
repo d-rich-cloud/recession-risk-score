@@ -2,10 +2,10 @@
 """Weekly U.S. recession-risk score (1-100; 100 = the U.S. is in a recession).
 
 Usage:
-  python3 /workspace/recession-watch/run.py            # weekly run: download, score, append history, write latest.*
-  python3 /workspace/recession-watch/run.py --refit    # re-derive calibration + weights from history, rewrite backtest
-  python3 /workspace/recession-watch/run.py --backfill # (re)seed history.csv with the past 52 weekly scores
-  python3 /workspace/recession-watch/run.py --offline  # skip downloads, use cached data
+  python3 run.py            # weekly run: download, score, append history, write latest.*
+  python3 run.py --refit    # re-derive calibration + weights from history, rewrite backtest
+  python3 run.py --backfill # (re)seed history.csv with the past 52 weekly scores
+  python3 run.py --offline  # skip downloads, use cached data
 
 Data: FRED CSV downloads (no key) + OECD SDMX API for the OECD Composite Leading Indicator.
 Every number comes from the downloaded series; nothing is invented.

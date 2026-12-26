@@ -1,6 +1,6 @@
 # Recession-risk score - methodology
 
-Fitted 2026-12-10. Score runs 1-100, where **100 = conditions look like the U.S. is in a recession** and roughly 10 is a typical calm expansion month. Run weekly with `python3 /workspace/recession-watch/run.py`.
+Fitted 2026-12-10. Score runs 1-100, where **100 = conditions look like the U.S. is in a recession** and roughly 10 is a typical calm expansion month. Run weekly with `python3 run.py`.
 
 ## Data (all free, no API key)
 FRED CSV downloads (`https://fred.stlouisfed.org/graph/fredgraph.csv?id=ID`) plus the OECD SDMX API for the OECD Composite Leading Indicator. Each series ID was verified by download on the fit date.
